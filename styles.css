@@ -1,0 +1,41 @@
+
+body {
+    background-color: rgb(255, 255, 255);
+    margin: 40px;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    font-family: poppins;
+    font-size: 300%;
+    margin: 20px 0;
+    padding:0%;
+}
+
+h2 {
+    color: rgb(75, 75, 82);
+    font-family: poppins;
+    font-size: 150%;
+    margin: 20px 0;
+    padding:0%;
+}
+
+p {
+    color: black;
+    font-family: poppins;
+    font-size: 120%;
+    margin: 20px 0;
+    padding:0%;
+}
+
+li {
+    color: black;
+    font-family: poppins;
+    font-size: 120%;
+}
+
+hr {
+    border: 1px solid rgb(0, 0, 0);
+    margin: 20px 0;
+    padding:0%;
+}
